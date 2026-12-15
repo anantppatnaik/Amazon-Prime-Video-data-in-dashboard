@@ -24,7 +24,3 @@ To explore the dashboard:
 2. Clone this repository.
 3. Open `Amazon_Prime_Video_Dashboard.pbix` with Power BI.
 4. Interact with the dashboard.
-
-## Contact
-
-For inquiries and collaborations, feel free to reach out to sdeminhaj@gmail.com.
